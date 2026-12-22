@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="291.48337"
+   height="374.55106"
+   viewBox="0 0 77.121639 99.099966"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="mascote.svg"
+   inkscape:export-filename="/home/anderson/Área de Trabalho/mascote.svg"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.5"
+     inkscape:cx="102"
+     inkscape:cy="923"
+     inkscape:window-width="1366"
+     inkscape:window-height="680"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="77.121635"
+       height="99.099968"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect352-2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,4.3953838,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,3.3730062,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0.6399765,0,1 @ F,0,0,1,0,0.6399765,0,1 @ F,0,0,1,0,0.6399765,0,1 @ F,0,0,1,0,0.6399765,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,3.3730062,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer9"
+     inkscape:label="capelo"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <path
+       d="m 49.968897,223.35312 -0.919139,0.36762 -9.999907,4.00028 -4.999694,1.99987 -1.86841,0.74729 a 1.3867385,1.3867385 90.549567 0 0 -0.0246,2.56503 l 1.893014,0.79958 4.999694,2.11201 1.837098,0.77618 v 4.99298 c 2.348305,-2.0495 5.143847,-3.52072 8.162809,-4.29586 1.62216,-0.41654 3.290285,-0.62731 4.965071,-0.62735 0,0 0.03514,0 0.03514,0 1.687315,0.003 3.367445,0.21986 5.000212,0.64544 2.992581,0.77988 5.76308,2.2443 8.093046,4.27777 v -4.99298 l 1.90686,-0.80098 5.666321,-2.37918 v 3.18171 l -0.09435,0 a 0.6399765,0.6399765 135 0 0 -0.639976,0.63998 v 3.71664 a 0.6399765,0.6399765 45 0 0 0.639976,0.63998 h 1.616511 a 0.6399765,0.6399765 135 0 0 0.639977,-0.63998 v -3.71664 a 0.6399765,0.6399765 45 0 0 -0.639977,-0.63998 h -0.09486 v -3.78116 a 1.3420445,1.3420445 84.790474 0 0 -0.225498,-2.47325 l -6.868126,-2.7471 -9.999906,-4.00028 -0.91914,-0.36762 a 10.989639,10.989639 180 0 0 -8.162144,0 z"
+       style="fill:#4d4d4d;stroke:#666666;stroke-width:7.805e-05;stroke-linecap:round"
+       id="path352-3-3"
+       inkscape:path-effect="#path-effect352-2"
+       inkscape:original-d="m 54.049969,221.72087 -5.000211,1.99987 -9.999907,4.00028 -4.999694,1.99987 -5.000212,1.99988 5.000212,2.11202 4.999694,2.11201 1.837098,0.77618 v 4.99298 a 19.965055,19.965055 0 0 1 8.162809,-4.29586 19.965055,19.965055 0 0 1 4.965071,-0.62735 19.965055,19.965055 0 0 1 0.03514,0 19.965055,19.965055 0 0 1 5.000212,0.64544 19.965055,19.965055 0 0 1 8.093046,4.27777 v -4.99298 l 1.90686,-0.80098 5.666321,-2.37918 v 3.18171 h -0.734322 v 4.9966 h 2.896464 v -4.9966 h -0.734839 v -3.78116 l 2.906283,-1.2206 -9.999907,-3.99975 -9.999906,-4.00028 z"
+       inkscape:export-filename="Área de Trabalho/Logo Lârn.svg"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       transform="translate(51.41363,-153.03168)" />
+  </g>
+  <g
+     inkscape:label="perna_dir"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.81503;stroke-linecap:round"
+       d="m 100.55664,129.80117 v 37.91568 l -3.352638,-0.0409"
+       id="path5" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="perna_esq"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <g
+       id="g6"
+       transform="matrix(-1,0,0,1,209.05312,-3.1827901)"
+       style="display:inline">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.81503;stroke-linecap:round"
+         d="m 99.609757,132.98396 v 37.91568 l -3.352637,-0.0409"
+         id="path6" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="braco_dir"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.99897;stroke-linecap:round"
+       d="m 80.999485,108.77041 0.16978,38.00102"
+       id="path7" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="braco_esq"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.99897;stroke-linecap:round"
+       d="m 129.91219,110.66541 c 13.77163,2.02776 22.50829,-7.14431 26.20997,-27.516242"
+       id="path8"
+       sodipodi:nodetypes="cc" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="corpo"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <circle
+       style="fill:#ff6600;stroke-width:2.14053;stroke-linecap:round"
+       id="path1-0"
+       cx="105"
+       cy="108.57197"
+       r="25" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer6"
+     inkscape:label="boca"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:2;stroke-linecap:round"
+       d="m 96.581012,110.9482 c 5.550058,4.58611 11.162718,4.58611 16.837978,0"
+       id="path4"
+       sodipodi:nodetypes="cc" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer7"
+     inkscape:label="olho_dir"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <circle
+       style="fill:#4d4d4d;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.931858;stroke-linecap:round"
+       id="path3"
+       cx="87.576065"
+       cy="110.60604"
+       r="2.0340712" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer8"
+     inkscape:label="olho_esq"
+     style="display:inline"
+     transform="translate(-80.000002,-69.535538)">
+    <circle
+       style="fill:#4d4d4d;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.931858;stroke-linecap:round"
+       id="path3-1"
+       cx="122.42393"
+       cy="110.7192"
+       r="2.0340712" />
+  </g>
+</svg>

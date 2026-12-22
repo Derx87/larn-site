@@ -1,0 +1,34 @@
+:root{--g:#333;--l:#f60;--f:#f7f7f7}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:1.05rem/1.6 Jost,sans-serif;color:var(--g);background:#fff}
+h1,h2,b{font-family:MuseoModerno,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,7vw,4.5rem)}
+h1 i{color:var(--l);font-style:normal}
+h2{margin-bottom:1rem}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--l)}
+.w{max-width:1040px;margin:auto;padding:1.25rem}
+header,footer .w{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+.logo{width:110px;display:block}
+nav,.redes{display:flex;flex-wrap:wrap;gap:1.25rem}
+nav a:hover,footer a:hover{text-decoration:underline var(--l) 3px}
+.hero{display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:center;padding-block:3rem}
+.hero p{margin:1.25rem 0;max-width:32ch}
+.hero img{width:min(100%,300px);justify-self:center}
+.btn{display:inline-block;background:var(--g);color:#fff;padding:.75rem 1.5rem;border-radius:99px}
+.metodo{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-bottom:3rem}
+.metodo a{border:2px solid var(--g);border-radius:14px;padding:1rem;line-height:1.4}
+.metodo a:hover{border-color:var(--l)}
+.metodo b{display:block;font-size:2rem}
+.metodo strong{display:block}
+.faixa{background:var(--f);padding-block:2rem}
+.sobre{display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:center}
+video{width:100%;border-radius:14px;border:1px solid #ddd}
+.sobre p{margin-bottom:.75rem}
+.carrossel{display:flex;gap:.5rem;align-items:stretch}
+#posts{flex:1;display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory}
+#posts a{flex:0 0 calc((100% - 2rem)/3);min-height:120px;background:#fff;border-radius:10px;padding:1rem;scroll-snap-align:start}
+button{border:0;background:none;font-size:2rem;color:var(--g);cursor:pointer}
+footer{background:var(--g);color:#fff}
+@media(max-width:700px){.hero,.sobre{grid-template-columns:1fr}.metodo{grid-template-columns:1fr 1fr}#posts a{flex-basis:80%}}
